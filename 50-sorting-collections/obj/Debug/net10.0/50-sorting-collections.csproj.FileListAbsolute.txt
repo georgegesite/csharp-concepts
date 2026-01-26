@@ -1,0 +1,15 @@
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/50-sorting-collections/bin/Debug/net10.0/50-sorting-collections
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/50-sorting-collections/bin/Debug/net10.0/50-sorting-collections.deps.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/50-sorting-collections/bin/Debug/net10.0/50-sorting-collections.runtimeconfig.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/50-sorting-collections/bin/Debug/net10.0/50-sorting-collections.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/50-sorting-collections/bin/Debug/net10.0/50-sorting-collections.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/50-sorting-collections/obj/Debug/net10.0/50-sorting-collections.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/50-sorting-collections/obj/Debug/net10.0/50-sorting-collections.AssemblyInfoInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/50-sorting-collections/obj/Debug/net10.0/50-sorting-collections.AssemblyInfo.cs
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/50-sorting-collections/obj/Debug/net10.0/50-sorting-collections.csproj.CoreCompileInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/50-sorting-collections/obj/Debug/net10.0/50-sorting-collections.sourcelink.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/50-sorting-collections/obj/Debug/net10.0/50-sorting-collections.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/50-sorting-collections/obj/Debug/net10.0/refint/50-sorting-collections.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/50-sorting-collections/obj/Debug/net10.0/50-sorting-collections.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/50-sorting-collections/obj/Debug/net10.0/50-sorting-collections.genruntimeconfig.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/50-sorting-collections/obj/Debug/net10.0/ref/50-sorting-collections.dll

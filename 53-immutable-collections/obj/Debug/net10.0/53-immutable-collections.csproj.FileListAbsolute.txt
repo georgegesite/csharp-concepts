@@ -1,0 +1,15 @@
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/53-immutable-collections/bin/Debug/net10.0/53-immutable-collections
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/53-immutable-collections/bin/Debug/net10.0/53-immutable-collections.deps.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/53-immutable-collections/bin/Debug/net10.0/53-immutable-collections.runtimeconfig.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/53-immutable-collections/bin/Debug/net10.0/53-immutable-collections.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/53-immutable-collections/bin/Debug/net10.0/53-immutable-collections.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/53-immutable-collections/obj/Debug/net10.0/53-immutable-collections.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/53-immutable-collections/obj/Debug/net10.0/53-immutable-collections.AssemblyInfoInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/53-immutable-collections/obj/Debug/net10.0/53-immutable-collections.AssemblyInfo.cs
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/53-immutable-collections/obj/Debug/net10.0/53-immutable-collections.csproj.CoreCompileInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/53-immutable-collections/obj/Debug/net10.0/53-immutable-collections.sourcelink.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/53-immutable-collections/obj/Debug/net10.0/53-immutable-collections.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/53-immutable-collections/obj/Debug/net10.0/refint/53-immutable-collections.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/53-immutable-collections/obj/Debug/net10.0/53-immutable-collections.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/53-immutable-collections/obj/Debug/net10.0/53-immutable-collections.genruntimeconfig.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/53-immutable-collections/obj/Debug/net10.0/ref/53-immutable-collections.dll

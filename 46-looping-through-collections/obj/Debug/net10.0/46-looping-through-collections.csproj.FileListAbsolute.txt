@@ -1,0 +1,15 @@
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/46-looping-through-collections/bin/Debug/net10.0/46-looping-through-collections
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/46-looping-through-collections/bin/Debug/net10.0/46-looping-through-collections.deps.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/46-looping-through-collections/bin/Debug/net10.0/46-looping-through-collections.runtimeconfig.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/46-looping-through-collections/bin/Debug/net10.0/46-looping-through-collections.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/46-looping-through-collections/bin/Debug/net10.0/46-looping-through-collections.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/46-looping-through-collections/obj/Debug/net10.0/46-looping-through-collections.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/46-looping-through-collections/obj/Debug/net10.0/46-looping-through-collections.AssemblyInfoInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/46-looping-through-collections/obj/Debug/net10.0/46-looping-through-collections.AssemblyInfo.cs
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/46-looping-through-collections/obj/Debug/net10.0/46-looping-through-collections.csproj.CoreCompileInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/46-looping-through-collections/obj/Debug/net10.0/46-looping-through-collections.sourcelink.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/46-looping-through-collections/obj/Debug/net10.0/46-looping-through-collections.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/46-looping-through-collections/obj/Debug/net10.0/refint/46-looping-through-collections.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/46-looping-through-collections/obj/Debug/net10.0/46-looping-through-collections.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/46-looping-through-collections/obj/Debug/net10.0/46-looping-through-collections.genruntimeconfig.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/46-looping-through-collections/obj/Debug/net10.0/ref/46-looping-through-collections.dll

@@ -1,0 +1,15 @@
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/56-introduction-to-linq/bin/Debug/net10.0/56-introduction-to-linq
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/56-introduction-to-linq/bin/Debug/net10.0/56-introduction-to-linq.deps.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/56-introduction-to-linq/bin/Debug/net10.0/56-introduction-to-linq.runtimeconfig.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/56-introduction-to-linq/bin/Debug/net10.0/56-introduction-to-linq.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/56-introduction-to-linq/bin/Debug/net10.0/56-introduction-to-linq.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/56-introduction-to-linq/obj/Debug/net10.0/56-introduction-to-linq.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/56-introduction-to-linq/obj/Debug/net10.0/56-introduction-to-linq.AssemblyInfoInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/56-introduction-to-linq/obj/Debug/net10.0/56-introduction-to-linq.AssemblyInfo.cs
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/56-introduction-to-linq/obj/Debug/net10.0/56-introduction-to-linq.csproj.CoreCompileInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/56-introduction-to-linq/obj/Debug/net10.0/56-introduction-to-linq.sourcelink.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/56-introduction-to-linq/obj/Debug/net10.0/56-introduction-to-linq.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/56-introduction-to-linq/obj/Debug/net10.0/refint/56-introduction-to-linq.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/56-introduction-to-linq/obj/Debug/net10.0/56-introduction-to-linq.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/56-introduction-to-linq/obj/Debug/net10.0/56-introduction-to-linq.genruntimeconfig.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/56-introduction-to-linq/obj/Debug/net10.0/ref/56-introduction-to-linq.dll

@@ -1,0 +1,15 @@
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/48-arraylist-vs-generic-collections/bin/Debug/net10.0/48-arraylist-vs-generic-collections
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/48-arraylist-vs-generic-collections/bin/Debug/net10.0/48-arraylist-vs-generic-collections.deps.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/48-arraylist-vs-generic-collections/bin/Debug/net10.0/48-arraylist-vs-generic-collections.runtimeconfig.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/48-arraylist-vs-generic-collections/bin/Debug/net10.0/48-arraylist-vs-generic-collections.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/48-arraylist-vs-generic-collections/bin/Debug/net10.0/48-arraylist-vs-generic-collections.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/48-arraylist-vs-generic-collections/obj/Debug/net10.0/48-arraylist-vs-generic-collections.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/48-arraylist-vs-generic-collections/obj/Debug/net10.0/48-arraylist-vs-generic-collections.AssemblyInfoInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/48-arraylist-vs-generic-collections/obj/Debug/net10.0/48-arraylist-vs-generic-collections.AssemblyInfo.cs
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/48-arraylist-vs-generic-collections/obj/Debug/net10.0/48-arraylist-vs-generic-collections.csproj.CoreCompileInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/48-arraylist-vs-generic-collections/obj/Debug/net10.0/48-arraylist-vs-generic-collections.sourcelink.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/48-arraylist-vs-generic-collections/obj/Debug/net10.0/48-arraylist-vs-generic-collections.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/48-arraylist-vs-generic-collections/obj/Debug/net10.0/refint/48-arraylist-vs-generic-collections.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/48-arraylist-vs-generic-collections/obj/Debug/net10.0/48-arraylist-vs-generic-collections.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/48-arraylist-vs-generic-collections/obj/Debug/net10.0/48-arraylist-vs-generic-collections.genruntimeconfig.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/48-arraylist-vs-generic-collections/obj/Debug/net10.0/ref/48-arraylist-vs-generic-collections.dll

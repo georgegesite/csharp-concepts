@@ -1,0 +1,15 @@
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/57-basic-linq-queries/bin/Debug/net10.0/57-basic-linq-queries
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/57-basic-linq-queries/bin/Debug/net10.0/57-basic-linq-queries.deps.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/57-basic-linq-queries/bin/Debug/net10.0/57-basic-linq-queries.runtimeconfig.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/57-basic-linq-queries/bin/Debug/net10.0/57-basic-linq-queries.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/57-basic-linq-queries/bin/Debug/net10.0/57-basic-linq-queries.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/57-basic-linq-queries/obj/Debug/net10.0/57-basic-linq-queries.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/57-basic-linq-queries/obj/Debug/net10.0/57-basic-linq-queries.AssemblyInfoInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/57-basic-linq-queries/obj/Debug/net10.0/57-basic-linq-queries.AssemblyInfo.cs
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/57-basic-linq-queries/obj/Debug/net10.0/57-basic-linq-queries.csproj.CoreCompileInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/57-basic-linq-queries/obj/Debug/net10.0/57-basic-linq-queries.sourcelink.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/57-basic-linq-queries/obj/Debug/net10.0/57-basic-linq-queries.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/57-basic-linq-queries/obj/Debug/net10.0/refint/57-basic-linq-queries.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/57-basic-linq-queries/obj/Debug/net10.0/57-basic-linq-queries.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/57-basic-linq-queries/obj/Debug/net10.0/57-basic-linq-queries.genruntimeconfig.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/57-basic-linq-queries/obj/Debug/net10.0/ref/57-basic-linq-queries.dll

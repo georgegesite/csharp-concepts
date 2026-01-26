@@ -1,0 +1,15 @@
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/41-list-deep-dive/bin/Debug/net10.0/41-list-deep-dive
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/41-list-deep-dive/bin/Debug/net10.0/41-list-deep-dive.deps.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/41-list-deep-dive/bin/Debug/net10.0/41-list-deep-dive.runtimeconfig.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/41-list-deep-dive/bin/Debug/net10.0/41-list-deep-dive.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/41-list-deep-dive/bin/Debug/net10.0/41-list-deep-dive.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/41-list-deep-dive/obj/Debug/net10.0/41-list-deep-dive.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/41-list-deep-dive/obj/Debug/net10.0/41-list-deep-dive.AssemblyInfoInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/41-list-deep-dive/obj/Debug/net10.0/41-list-deep-dive.AssemblyInfo.cs
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/41-list-deep-dive/obj/Debug/net10.0/41-list-deep-dive.csproj.CoreCompileInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/41-list-deep-dive/obj/Debug/net10.0/41-list-deep-dive.sourcelink.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/41-list-deep-dive/obj/Debug/net10.0/41-list-deep-dive.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/41-list-deep-dive/obj/Debug/net10.0/refint/41-list-deep-dive.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/41-list-deep-dive/obj/Debug/net10.0/41-list-deep-dive.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/41-list-deep-dive/obj/Debug/net10.0/41-list-deep-dive.genruntimeconfig.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/41-list-deep-dive/obj/Debug/net10.0/ref/41-list-deep-dive.dll

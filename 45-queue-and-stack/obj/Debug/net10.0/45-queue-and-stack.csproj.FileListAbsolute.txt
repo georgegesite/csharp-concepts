@@ -1,0 +1,15 @@
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/45-queue-and-stack/bin/Debug/net10.0/45-queue-and-stack
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/45-queue-and-stack/bin/Debug/net10.0/45-queue-and-stack.deps.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/45-queue-and-stack/bin/Debug/net10.0/45-queue-and-stack.runtimeconfig.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/45-queue-and-stack/bin/Debug/net10.0/45-queue-and-stack.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/45-queue-and-stack/bin/Debug/net10.0/45-queue-and-stack.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/45-queue-and-stack/obj/Debug/net10.0/45-queue-and-stack.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/45-queue-and-stack/obj/Debug/net10.0/45-queue-and-stack.AssemblyInfoInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/45-queue-and-stack/obj/Debug/net10.0/45-queue-and-stack.AssemblyInfo.cs
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/45-queue-and-stack/obj/Debug/net10.0/45-queue-and-stack.csproj.CoreCompileInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/45-queue-and-stack/obj/Debug/net10.0/45-queue-and-stack.sourcelink.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/45-queue-and-stack/obj/Debug/net10.0/45-queue-and-stack.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/45-queue-and-stack/obj/Debug/net10.0/refint/45-queue-and-stack.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/45-queue-and-stack/obj/Debug/net10.0/45-queue-and-stack.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/45-queue-and-stack/obj/Debug/net10.0/45-queue-and-stack.genruntimeconfig.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/45-queue-and-stack/obj/Debug/net10.0/ref/45-queue-and-stack.dll

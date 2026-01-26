@@ -1,0 +1,15 @@
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/44-hashset-for-unique-items/bin/Debug/net10.0/44-hashset-for-unique-items
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/44-hashset-for-unique-items/bin/Debug/net10.0/44-hashset-for-unique-items.deps.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/44-hashset-for-unique-items/bin/Debug/net10.0/44-hashset-for-unique-items.runtimeconfig.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/44-hashset-for-unique-items/bin/Debug/net10.0/44-hashset-for-unique-items.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/44-hashset-for-unique-items/bin/Debug/net10.0/44-hashset-for-unique-items.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/44-hashset-for-unique-items/obj/Debug/net10.0/44-hashset-for-unique-items.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/44-hashset-for-unique-items/obj/Debug/net10.0/44-hashset-for-unique-items.AssemblyInfoInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/44-hashset-for-unique-items/obj/Debug/net10.0/44-hashset-for-unique-items.AssemblyInfo.cs
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/44-hashset-for-unique-items/obj/Debug/net10.0/44-hashset-for-unique-items.csproj.CoreCompileInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/44-hashset-for-unique-items/obj/Debug/net10.0/44-hashset-for-unique-items.sourcelink.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/44-hashset-for-unique-items/obj/Debug/net10.0/44-hashset-for-unique-items.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/44-hashset-for-unique-items/obj/Debug/net10.0/refint/44-hashset-for-unique-items.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/44-hashset-for-unique-items/obj/Debug/net10.0/44-hashset-for-unique-items.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/44-hashset-for-unique-items/obj/Debug/net10.0/44-hashset-for-unique-items.genruntimeconfig.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/44-hashset-for-unique-items/obj/Debug/net10.0/ref/44-hashset-for-unique-items.dll

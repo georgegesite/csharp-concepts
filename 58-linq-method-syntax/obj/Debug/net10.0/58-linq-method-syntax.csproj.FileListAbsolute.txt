@@ -1,0 +1,15 @@
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/58-linq-method-syntax/bin/Debug/net10.0/58-linq-method-syntax
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/58-linq-method-syntax/bin/Debug/net10.0/58-linq-method-syntax.deps.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/58-linq-method-syntax/bin/Debug/net10.0/58-linq-method-syntax.runtimeconfig.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/58-linq-method-syntax/bin/Debug/net10.0/58-linq-method-syntax.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/58-linq-method-syntax/bin/Debug/net10.0/58-linq-method-syntax.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/58-linq-method-syntax/obj/Debug/net10.0/58-linq-method-syntax.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/58-linq-method-syntax/obj/Debug/net10.0/58-linq-method-syntax.AssemblyInfoInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/58-linq-method-syntax/obj/Debug/net10.0/58-linq-method-syntax.AssemblyInfo.cs
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/58-linq-method-syntax/obj/Debug/net10.0/58-linq-method-syntax.csproj.CoreCompileInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/58-linq-method-syntax/obj/Debug/net10.0/58-linq-method-syntax.sourcelink.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/58-linq-method-syntax/obj/Debug/net10.0/58-linq-method-syntax.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/58-linq-method-syntax/obj/Debug/net10.0/refint/58-linq-method-syntax.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/58-linq-method-syntax/obj/Debug/net10.0/58-linq-method-syntax.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/58-linq-method-syntax/obj/Debug/net10.0/58-linq-method-syntax.genruntimeconfig.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/58-linq-method-syntax/obj/Debug/net10.0/ref/58-linq-method-syntax.dll

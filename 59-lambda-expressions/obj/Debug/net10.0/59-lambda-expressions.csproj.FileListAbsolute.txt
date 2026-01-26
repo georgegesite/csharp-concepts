@@ -1,0 +1,15 @@
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/59-lambda-expressions/bin/Debug/net10.0/59-lambda-expressions
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/59-lambda-expressions/bin/Debug/net10.0/59-lambda-expressions.deps.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/59-lambda-expressions/bin/Debug/net10.0/59-lambda-expressions.runtimeconfig.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/59-lambda-expressions/bin/Debug/net10.0/59-lambda-expressions.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/59-lambda-expressions/bin/Debug/net10.0/59-lambda-expressions.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/59-lambda-expressions/obj/Debug/net10.0/59-lambda-expressions.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/59-lambda-expressions/obj/Debug/net10.0/59-lambda-expressions.AssemblyInfoInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/59-lambda-expressions/obj/Debug/net10.0/59-lambda-expressions.AssemblyInfo.cs
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/59-lambda-expressions/obj/Debug/net10.0/59-lambda-expressions.csproj.CoreCompileInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/59-lambda-expressions/obj/Debug/net10.0/59-lambda-expressions.sourcelink.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/59-lambda-expressions/obj/Debug/net10.0/59-lambda-expressions.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/59-lambda-expressions/obj/Debug/net10.0/refint/59-lambda-expressions.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/59-lambda-expressions/obj/Debug/net10.0/59-lambda-expressions.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/59-lambda-expressions/obj/Debug/net10.0/59-lambda-expressions.genruntimeconfig.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/59-lambda-expressions/obj/Debug/net10.0/ref/59-lambda-expressions.dll

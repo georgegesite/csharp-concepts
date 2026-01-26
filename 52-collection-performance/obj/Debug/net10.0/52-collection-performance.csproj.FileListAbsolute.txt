@@ -1,0 +1,15 @@
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/52-collection-performance/bin/Debug/net10.0/52-collection-performance
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/52-collection-performance/bin/Debug/net10.0/52-collection-performance.deps.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/52-collection-performance/bin/Debug/net10.0/52-collection-performance.runtimeconfig.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/52-collection-performance/bin/Debug/net10.0/52-collection-performance.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/52-collection-performance/bin/Debug/net10.0/52-collection-performance.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/52-collection-performance/obj/Debug/net10.0/52-collection-performance.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/52-collection-performance/obj/Debug/net10.0/52-collection-performance.AssemblyInfoInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/52-collection-performance/obj/Debug/net10.0/52-collection-performance.AssemblyInfo.cs
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/52-collection-performance/obj/Debug/net10.0/52-collection-performance.csproj.CoreCompileInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/52-collection-performance/obj/Debug/net10.0/52-collection-performance.sourcelink.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/52-collection-performance/obj/Debug/net10.0/52-collection-performance.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/52-collection-performance/obj/Debug/net10.0/refint/52-collection-performance.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/52-collection-performance/obj/Debug/net10.0/52-collection-performance.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/52-collection-performance/obj/Debug/net10.0/52-collection-performance.genruntimeconfig.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/52-collection-performance/obj/Debug/net10.0/ref/52-collection-performance.dll
