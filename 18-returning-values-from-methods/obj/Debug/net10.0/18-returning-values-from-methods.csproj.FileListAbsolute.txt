@@ -1,0 +1,15 @@
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/18-returning-values-from-methods/bin/Debug/net10.0/18-returning-values-from-methods
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/18-returning-values-from-methods/bin/Debug/net10.0/18-returning-values-from-methods.deps.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/18-returning-values-from-methods/bin/Debug/net10.0/18-returning-values-from-methods.runtimeconfig.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/18-returning-values-from-methods/bin/Debug/net10.0/18-returning-values-from-methods.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/18-returning-values-from-methods/bin/Debug/net10.0/18-returning-values-from-methods.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/18-returning-values-from-methods/obj/Debug/net10.0/18-returning-values-from-methods.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/18-returning-values-from-methods/obj/Debug/net10.0/18-returning-values-from-methods.AssemblyInfoInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/18-returning-values-from-methods/obj/Debug/net10.0/18-returning-values-from-methods.AssemblyInfo.cs
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/18-returning-values-from-methods/obj/Debug/net10.0/18-returning-values-from-methods.csproj.CoreCompileInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/18-returning-values-from-methods/obj/Debug/net10.0/18-returning-values-from-methods.sourcelink.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/18-returning-values-from-methods/obj/Debug/net10.0/18-returning-values-from-methods.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/18-returning-values-from-methods/obj/Debug/net10.0/refint/18-returning-values-from-methods.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/18-returning-values-from-methods/obj/Debug/net10.0/18-returning-values-from-methods.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/18-returning-values-from-methods/obj/Debug/net10.0/18-returning-values-from-methods.genruntimeconfig.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/18-returning-values-from-methods/obj/Debug/net10.0/ref/18-returning-values-from-methods.dll

@@ -1,0 +1,15 @@
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/35-interfaces-in-csharp/bin/Debug/net10.0/35-interfaces-in-csharp
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/35-interfaces-in-csharp/bin/Debug/net10.0/35-interfaces-in-csharp.deps.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/35-interfaces-in-csharp/bin/Debug/net10.0/35-interfaces-in-csharp.runtimeconfig.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/35-interfaces-in-csharp/bin/Debug/net10.0/35-interfaces-in-csharp.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/35-interfaces-in-csharp/bin/Debug/net10.0/35-interfaces-in-csharp.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/35-interfaces-in-csharp/obj/Debug/net10.0/35-interfaces-in-csharp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/35-interfaces-in-csharp/obj/Debug/net10.0/35-interfaces-in-csharp.AssemblyInfoInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/35-interfaces-in-csharp/obj/Debug/net10.0/35-interfaces-in-csharp.AssemblyInfo.cs
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/35-interfaces-in-csharp/obj/Debug/net10.0/35-interfaces-in-csharp.csproj.CoreCompileInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/35-interfaces-in-csharp/obj/Debug/net10.0/35-interfaces-in-csharp.sourcelink.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/35-interfaces-in-csharp/obj/Debug/net10.0/35-interfaces-in-csharp.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/35-interfaces-in-csharp/obj/Debug/net10.0/refint/35-interfaces-in-csharp.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/35-interfaces-in-csharp/obj/Debug/net10.0/35-interfaces-in-csharp.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/35-interfaces-in-csharp/obj/Debug/net10.0/35-interfaces-in-csharp.genruntimeconfig.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/35-interfaces-in-csharp/obj/Debug/net10.0/ref/35-interfaces-in-csharp.dll

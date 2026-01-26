@@ -1,0 +1,15 @@
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/28-constructors-explained/bin/Debug/net10.0/28-constructors-explained
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/28-constructors-explained/bin/Debug/net10.0/28-constructors-explained.deps.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/28-constructors-explained/bin/Debug/net10.0/28-constructors-explained.runtimeconfig.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/28-constructors-explained/bin/Debug/net10.0/28-constructors-explained.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/28-constructors-explained/bin/Debug/net10.0/28-constructors-explained.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/28-constructors-explained/obj/Debug/net10.0/28-constructors-explained.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/28-constructors-explained/obj/Debug/net10.0/28-constructors-explained.AssemblyInfoInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/28-constructors-explained/obj/Debug/net10.0/28-constructors-explained.AssemblyInfo.cs
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/28-constructors-explained/obj/Debug/net10.0/28-constructors-explained.csproj.CoreCompileInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/28-constructors-explained/obj/Debug/net10.0/28-constructors-explained.sourcelink.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/28-constructors-explained/obj/Debug/net10.0/28-constructors-explained.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/28-constructors-explained/obj/Debug/net10.0/refint/28-constructors-explained.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/28-constructors-explained/obj/Debug/net10.0/28-constructors-explained.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/28-constructors-explained/obj/Debug/net10.0/28-constructors-explained.genruntimeconfig.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/28-constructors-explained/obj/Debug/net10.0/ref/28-constructors-explained.dll

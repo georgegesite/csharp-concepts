@@ -1,0 +1,15 @@
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/38-composition-vs-inheritance/bin/Debug/net10.0/38-composition-vs-inheritance
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/38-composition-vs-inheritance/bin/Debug/net10.0/38-composition-vs-inheritance.deps.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/38-composition-vs-inheritance/bin/Debug/net10.0/38-composition-vs-inheritance.runtimeconfig.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/38-composition-vs-inheritance/bin/Debug/net10.0/38-composition-vs-inheritance.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/38-composition-vs-inheritance/bin/Debug/net10.0/38-composition-vs-inheritance.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/38-composition-vs-inheritance/obj/Debug/net10.0/38-composition-vs-inheritance.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/38-composition-vs-inheritance/obj/Debug/net10.0/38-composition-vs-inheritance.AssemblyInfoInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/38-composition-vs-inheritance/obj/Debug/net10.0/38-composition-vs-inheritance.AssemblyInfo.cs
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/38-composition-vs-inheritance/obj/Debug/net10.0/38-composition-vs-inheritance.csproj.CoreCompileInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/38-composition-vs-inheritance/obj/Debug/net10.0/38-composition-vs-inheritance.sourcelink.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/38-composition-vs-inheritance/obj/Debug/net10.0/38-composition-vs-inheritance.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/38-composition-vs-inheritance/obj/Debug/net10.0/refint/38-composition-vs-inheritance.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/38-composition-vs-inheritance/obj/Debug/net10.0/38-composition-vs-inheritance.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/38-composition-vs-inheritance/obj/Debug/net10.0/38-composition-vs-inheritance.genruntimeconfig.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/38-composition-vs-inheritance/obj/Debug/net10.0/ref/38-composition-vs-inheritance.dll

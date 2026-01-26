@@ -1,0 +1,15 @@
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/19-understanding-scope/bin/Debug/net10.0/19-understanding-scope
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/19-understanding-scope/bin/Debug/net10.0/19-understanding-scope.deps.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/19-understanding-scope/bin/Debug/net10.0/19-understanding-scope.runtimeconfig.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/19-understanding-scope/bin/Debug/net10.0/19-understanding-scope.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/19-understanding-scope/bin/Debug/net10.0/19-understanding-scope.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/19-understanding-scope/obj/Debug/net10.0/19-understanding-scope.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/19-understanding-scope/obj/Debug/net10.0/19-understanding-scope.AssemblyInfoInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/19-understanding-scope/obj/Debug/net10.0/19-understanding-scope.AssemblyInfo.cs
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/19-understanding-scope/obj/Debug/net10.0/19-understanding-scope.csproj.CoreCompileInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/19-understanding-scope/obj/Debug/net10.0/19-understanding-scope.sourcelink.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/19-understanding-scope/obj/Debug/net10.0/19-understanding-scope.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/19-understanding-scope/obj/Debug/net10.0/refint/19-understanding-scope.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/19-understanding-scope/obj/Debug/net10.0/19-understanding-scope.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/19-understanding-scope/obj/Debug/net10.0/19-understanding-scope.genruntimeconfig.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/19-understanding-scope/obj/Debug/net10.0/ref/19-understanding-scope.dll

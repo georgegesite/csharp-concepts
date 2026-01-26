@@ -1,0 +1,15 @@
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/21-debugging-your-code/bin/Debug/net10.0/21-debugging-your-code
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/21-debugging-your-code/bin/Debug/net10.0/21-debugging-your-code.deps.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/21-debugging-your-code/bin/Debug/net10.0/21-debugging-your-code.runtimeconfig.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/21-debugging-your-code/bin/Debug/net10.0/21-debugging-your-code.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/21-debugging-your-code/bin/Debug/net10.0/21-debugging-your-code.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/21-debugging-your-code/obj/Debug/net10.0/21-debugging-your-code.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/21-debugging-your-code/obj/Debug/net10.0/21-debugging-your-code.AssemblyInfoInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/21-debugging-your-code/obj/Debug/net10.0/21-debugging-your-code.AssemblyInfo.cs
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/21-debugging-your-code/obj/Debug/net10.0/21-debugging-your-code.csproj.CoreCompileInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/21-debugging-your-code/obj/Debug/net10.0/21-debugging-your-code.sourcelink.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/21-debugging-your-code/obj/Debug/net10.0/21-debugging-your-code.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/21-debugging-your-code/obj/Debug/net10.0/refint/21-debugging-your-code.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/21-debugging-your-code/obj/Debug/net10.0/21-debugging-your-code.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/21-debugging-your-code/obj/Debug/net10.0/21-debugging-your-code.genruntimeconfig.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/21-debugging-your-code/obj/Debug/net10.0/ref/21-debugging-your-code.dll

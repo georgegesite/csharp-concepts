@@ -1,0 +1,15 @@
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/36-polymorphism-made-simple/bin/Debug/net10.0/36-polymorphism-made-simple
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/36-polymorphism-made-simple/bin/Debug/net10.0/36-polymorphism-made-simple.deps.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/36-polymorphism-made-simple/bin/Debug/net10.0/36-polymorphism-made-simple.runtimeconfig.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/36-polymorphism-made-simple/bin/Debug/net10.0/36-polymorphism-made-simple.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/36-polymorphism-made-simple/bin/Debug/net10.0/36-polymorphism-made-simple.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/36-polymorphism-made-simple/obj/Debug/net10.0/36-polymorphism-made-simple.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/36-polymorphism-made-simple/obj/Debug/net10.0/36-polymorphism-made-simple.AssemblyInfoInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/36-polymorphism-made-simple/obj/Debug/net10.0/36-polymorphism-made-simple.AssemblyInfo.cs
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/36-polymorphism-made-simple/obj/Debug/net10.0/36-polymorphism-made-simple.csproj.CoreCompileInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/36-polymorphism-made-simple/obj/Debug/net10.0/36-polymorphism-made-simple.sourcelink.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/36-polymorphism-made-simple/obj/Debug/net10.0/36-polymorphism-made-simple.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/36-polymorphism-made-simple/obj/Debug/net10.0/refint/36-polymorphism-made-simple.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/36-polymorphism-made-simple/obj/Debug/net10.0/36-polymorphism-made-simple.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/36-polymorphism-made-simple/obj/Debug/net10.0/36-polymorphism-made-simple.genruntimeconfig.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/36-polymorphism-made-simple/obj/Debug/net10.0/ref/36-polymorphism-made-simple.dll

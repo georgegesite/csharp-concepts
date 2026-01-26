@@ -1,0 +1,15 @@
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/27-creating-your-first-class/bin/Debug/net10.0/27-creating-your-first-class
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/27-creating-your-first-class/bin/Debug/net10.0/27-creating-your-first-class.deps.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/27-creating-your-first-class/bin/Debug/net10.0/27-creating-your-first-class.runtimeconfig.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/27-creating-your-first-class/bin/Debug/net10.0/27-creating-your-first-class.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/27-creating-your-first-class/bin/Debug/net10.0/27-creating-your-first-class.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/27-creating-your-first-class/obj/Debug/net10.0/27-creating-your-first-class.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/27-creating-your-first-class/obj/Debug/net10.0/27-creating-your-first-class.AssemblyInfoInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/27-creating-your-first-class/obj/Debug/net10.0/27-creating-your-first-class.AssemblyInfo.cs
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/27-creating-your-first-class/obj/Debug/net10.0/27-creating-your-first-class.csproj.CoreCompileInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/27-creating-your-first-class/obj/Debug/net10.0/27-creating-your-first-class.sourcelink.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/27-creating-your-first-class/obj/Debug/net10.0/27-creating-your-first-class.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/27-creating-your-first-class/obj/Debug/net10.0/refint/27-creating-your-first-class.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/27-creating-your-first-class/obj/Debug/net10.0/27-creating-your-first-class.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/27-creating-your-first-class/obj/Debug/net10.0/27-creating-your-first-class.genruntimeconfig.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/27-creating-your-first-class/obj/Debug/net10.0/ref/27-creating-your-first-class.dll

@@ -1,0 +1,15 @@
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/37-encapsulation-benefits/bin/Debug/net10.0/37-encapsulation-benefits
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/37-encapsulation-benefits/bin/Debug/net10.0/37-encapsulation-benefits.deps.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/37-encapsulation-benefits/bin/Debug/net10.0/37-encapsulation-benefits.runtimeconfig.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/37-encapsulation-benefits/bin/Debug/net10.0/37-encapsulation-benefits.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/37-encapsulation-benefits/bin/Debug/net10.0/37-encapsulation-benefits.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/37-encapsulation-benefits/obj/Debug/net10.0/37-encapsulation-benefits.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/37-encapsulation-benefits/obj/Debug/net10.0/37-encapsulation-benefits.AssemblyInfoInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/37-encapsulation-benefits/obj/Debug/net10.0/37-encapsulation-benefits.AssemblyInfo.cs
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/37-encapsulation-benefits/obj/Debug/net10.0/37-encapsulation-benefits.csproj.CoreCompileInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/37-encapsulation-benefits/obj/Debug/net10.0/37-encapsulation-benefits.sourcelink.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/37-encapsulation-benefits/obj/Debug/net10.0/37-encapsulation-benefits.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/37-encapsulation-benefits/obj/Debug/net10.0/refint/37-encapsulation-benefits.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/37-encapsulation-benefits/obj/Debug/net10.0/37-encapsulation-benefits.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/37-encapsulation-benefits/obj/Debug/net10.0/37-encapsulation-benefits.genruntimeconfig.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/37-encapsulation-benefits/obj/Debug/net10.0/ref/37-encapsulation-benefits.dll

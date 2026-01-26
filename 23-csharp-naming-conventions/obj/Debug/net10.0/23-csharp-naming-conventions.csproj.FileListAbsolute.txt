@@ -1,0 +1,15 @@
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/23-csharp-naming-conventions/obj/Debug/net10.0/23-csharp-naming-conventions.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/23-csharp-naming-conventions/obj/Debug/net10.0/23-csharp-naming-conventions.AssemblyInfoInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/23-csharp-naming-conventions/obj/Debug/net10.0/23-csharp-naming-conventions.AssemblyInfo.cs
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/23-csharp-naming-conventions/obj/Debug/net10.0/23-csharp-naming-conventions.csproj.CoreCompileInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/23-csharp-naming-conventions/obj/Debug/net10.0/23-csharp-naming-conventions.sourcelink.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/23-csharp-naming-conventions/bin/Debug/net10.0/23-csharp-naming-conventions
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/23-csharp-naming-conventions/bin/Debug/net10.0/23-csharp-naming-conventions.deps.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/23-csharp-naming-conventions/bin/Debug/net10.0/23-csharp-naming-conventions.runtimeconfig.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/23-csharp-naming-conventions/bin/Debug/net10.0/23-csharp-naming-conventions.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/23-csharp-naming-conventions/bin/Debug/net10.0/23-csharp-naming-conventions.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/23-csharp-naming-conventions/obj/Debug/net10.0/23-csharp-naming-conventions.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/23-csharp-naming-conventions/obj/Debug/net10.0/refint/23-csharp-naming-conventions.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/23-csharp-naming-conventions/obj/Debug/net10.0/23-csharp-naming-conventions.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/23-csharp-naming-conventions/obj/Debug/net10.0/23-csharp-naming-conventions.genruntimeconfig.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/23-csharp-naming-conventions/obj/Debug/net10.0/ref/23-csharp-naming-conventions.dll

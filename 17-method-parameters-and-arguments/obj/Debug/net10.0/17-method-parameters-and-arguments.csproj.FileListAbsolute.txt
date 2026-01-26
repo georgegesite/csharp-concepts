@@ -1,0 +1,15 @@
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/17-method-parameters-and-arguments/bin/Debug/net10.0/17-method-parameters-and-arguments
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/17-method-parameters-and-arguments/bin/Debug/net10.0/17-method-parameters-and-arguments.deps.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/17-method-parameters-and-arguments/bin/Debug/net10.0/17-method-parameters-and-arguments.runtimeconfig.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/17-method-parameters-and-arguments/bin/Debug/net10.0/17-method-parameters-and-arguments.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/17-method-parameters-and-arguments/bin/Debug/net10.0/17-method-parameters-and-arguments.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/17-method-parameters-and-arguments/obj/Debug/net10.0/17-method-parameters-and-arguments.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/17-method-parameters-and-arguments/obj/Debug/net10.0/17-method-parameters-and-arguments.AssemblyInfoInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/17-method-parameters-and-arguments/obj/Debug/net10.0/17-method-parameters-and-arguments.AssemblyInfo.cs
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/17-method-parameters-and-arguments/obj/Debug/net10.0/17-method-parameters-and-arguments.csproj.CoreCompileInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/17-method-parameters-and-arguments/obj/Debug/net10.0/17-method-parameters-and-arguments.sourcelink.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/17-method-parameters-and-arguments/obj/Debug/net10.0/17-method-parameters-and-arguments.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/17-method-parameters-and-arguments/obj/Debug/net10.0/refint/17-method-parameters-and-arguments.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/17-method-parameters-and-arguments/obj/Debug/net10.0/17-method-parameters-and-arguments.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/17-method-parameters-and-arguments/obj/Debug/net10.0/17-method-parameters-and-arguments.genruntimeconfig.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/17-method-parameters-and-arguments/obj/Debug/net10.0/ref/17-method-parameters-and-arguments.dll

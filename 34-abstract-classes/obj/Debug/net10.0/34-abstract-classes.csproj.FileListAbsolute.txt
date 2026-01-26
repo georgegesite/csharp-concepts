@@ -1,0 +1,15 @@
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/34-abstract-classes/bin/Debug/net10.0/34-abstract-classes
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/34-abstract-classes/bin/Debug/net10.0/34-abstract-classes.deps.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/34-abstract-classes/bin/Debug/net10.0/34-abstract-classes.runtimeconfig.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/34-abstract-classes/bin/Debug/net10.0/34-abstract-classes.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/34-abstract-classes/bin/Debug/net10.0/34-abstract-classes.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/34-abstract-classes/obj/Debug/net10.0/34-abstract-classes.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/34-abstract-classes/obj/Debug/net10.0/34-abstract-classes.AssemblyInfoInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/34-abstract-classes/obj/Debug/net10.0/34-abstract-classes.AssemblyInfo.cs
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/34-abstract-classes/obj/Debug/net10.0/34-abstract-classes.csproj.CoreCompileInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/34-abstract-classes/obj/Debug/net10.0/34-abstract-classes.sourcelink.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/34-abstract-classes/obj/Debug/net10.0/34-abstract-classes.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/34-abstract-classes/obj/Debug/net10.0/refint/34-abstract-classes.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/34-abstract-classes/obj/Debug/net10.0/34-abstract-classes.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/34-abstract-classes/obj/Debug/net10.0/34-abstract-classes.genruntimeconfig.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/34-abstract-classes/obj/Debug/net10.0/ref/34-abstract-classes.dll

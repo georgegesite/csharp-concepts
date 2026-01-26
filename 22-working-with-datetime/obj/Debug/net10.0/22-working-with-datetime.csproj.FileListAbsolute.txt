@@ -1,0 +1,15 @@
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/22-working-with-datetime/bin/Debug/net10.0/22-working-with-datetime
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/22-working-with-datetime/bin/Debug/net10.0/22-working-with-datetime.deps.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/22-working-with-datetime/bin/Debug/net10.0/22-working-with-datetime.runtimeconfig.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/22-working-with-datetime/bin/Debug/net10.0/22-working-with-datetime.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/22-working-with-datetime/bin/Debug/net10.0/22-working-with-datetime.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/22-working-with-datetime/obj/Debug/net10.0/22-working-with-datetime.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/22-working-with-datetime/obj/Debug/net10.0/22-working-with-datetime.AssemblyInfoInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/22-working-with-datetime/obj/Debug/net10.0/22-working-with-datetime.AssemblyInfo.cs
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/22-working-with-datetime/obj/Debug/net10.0/22-working-with-datetime.csproj.CoreCompileInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/22-working-with-datetime/obj/Debug/net10.0/22-working-with-datetime.sourcelink.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/22-working-with-datetime/obj/Debug/net10.0/22-working-with-datetime.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/22-working-with-datetime/obj/Debug/net10.0/refint/22-working-with-datetime.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/22-working-with-datetime/obj/Debug/net10.0/22-working-with-datetime.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/22-working-with-datetime/obj/Debug/net10.0/22-working-with-datetime.genruntimeconfig.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/22-working-with-datetime/obj/Debug/net10.0/ref/22-working-with-datetime.dll

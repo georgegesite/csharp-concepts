@@ -1,0 +1,15 @@
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/30-access-modifiers/bin/Debug/net10.0/30-access-modifiers
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/30-access-modifiers/bin/Debug/net10.0/30-access-modifiers.deps.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/30-access-modifiers/bin/Debug/net10.0/30-access-modifiers.runtimeconfig.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/30-access-modifiers/bin/Debug/net10.0/30-access-modifiers.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/30-access-modifiers/bin/Debug/net10.0/30-access-modifiers.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/30-access-modifiers/obj/Debug/net10.0/30-access-modifiers.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/30-access-modifiers/obj/Debug/net10.0/30-access-modifiers.AssemblyInfoInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/30-access-modifiers/obj/Debug/net10.0/30-access-modifiers.AssemblyInfo.cs
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/30-access-modifiers/obj/Debug/net10.0/30-access-modifiers.csproj.CoreCompileInputs.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/30-access-modifiers/obj/Debug/net10.0/30-access-modifiers.sourcelink.json
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/30-access-modifiers/obj/Debug/net10.0/30-access-modifiers.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/30-access-modifiers/obj/Debug/net10.0/refint/30-access-modifiers.dll
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/30-access-modifiers/obj/Debug/net10.0/30-access-modifiers.pdb
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/30-access-modifiers/obj/Debug/net10.0/30-access-modifiers.genruntimeconfig.cache
+/Users/ervistrupja/Documents/Education/Udemy/100Concepts/100-csharp-concepts-in-100-minutes/30-access-modifiers/obj/Debug/net10.0/ref/30-access-modifiers.dll
