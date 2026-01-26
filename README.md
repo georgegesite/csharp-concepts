@@ -23,8 +23,10 @@ Follow these steps to run the examples locally on your machine.
 **Verify your installation:**
 ```bash
 dotnet --version
+```
 
 **Run an example:**
 Navigate to any project folder and run the following command:
 ```bash
 dotnet run
+```
