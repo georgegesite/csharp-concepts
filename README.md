@@ -1,4 +1,4 @@
-# 100 C# Concepts in 100 Clips
+# C# Concepts
 
 ![C# Badge](https://img.shields.io/badge/Language-C%23-purple) ![.NET Badge](https://img.shields.io/badge/Platform-.NET-blue) ![License Badge](https://img.shields.io/badge/License-MIT-green)
 
@@ -6,7 +6,7 @@ Welcome to the **C# Concepts** repository. This project is a curated collection 
 
 > "Stick around and learn C#  - one concept at a time."
 
-##  About This Repository
+## About This Repository
 
 This repository contains distinct code examples covering modern C# development. The guide serves as both a learning path and a quick reference for developers of all levels.
 
@@ -16,7 +16,7 @@ The content is organized into seven core modules ranging from basic syntax to ad
 
 We are going to use .NET 10 SDK or later. 
 
-##  Getting Started
+## Getting Started
 
 Follow these steps to run the examples locally on your machine.
 
