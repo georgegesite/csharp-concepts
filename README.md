@@ -4,6 +4,7 @@
 
 Welcome to the **C# Concepts** repository. This project is a curated collection of code snippets and scripts designed to teach C# fundamentals, object-oriented programming, and advanced features.
 
+Forked from *etrupja/100-csharp-concepts-in-100-minutes* repository.
 > "Stick around and learn C#  - one concept at a time."
 
 ## About This Repository
