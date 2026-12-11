@@ -1,6 +1,19 @@
 // Creating arrays
+
+// Fixed size without initial values.
 int[] numbers = new int[5];
-int[] scores = { 95, 87, 92 };
+
+//  The cleanest way to initialize an array with known values
+string[] days = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"];
+foreach (var day in days)
+{
+    Console.WriteLine(day);
+}
+
+// Traditional way to initialize an array with known values
+// int[] scores = { 95, 87, 92 };
+int[] scores = new int[] { 90, 85, 95 };
+
 
 // Accessing elements (zero-based indexing)
 Console.WriteLine($"First score: {scores[0]}");

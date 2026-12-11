@@ -1,6 +1,6 @@
 Counter c1 = new Counter();
 c1.Increment();
-Console.WriteLine(Counter.Count);
+Console.WriteLine(Counter.Count); // You can call Count member directly from the Counter Class
 
 class Counter
 {
