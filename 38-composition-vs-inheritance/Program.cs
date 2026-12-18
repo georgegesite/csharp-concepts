@@ -1,3 +1,6 @@
+// Composition models a has-a relationship. A Car has an Engine and delegates part of driving to
+// it. Inheritance models an is-a relationship, like Dog inheriting from Animal.
+
 Car car = new Car();
 car.Drive();
 

@@ -4,6 +4,8 @@
 // - Mobile games (Unity)
 // - Desktop software
 
+// C# is the language you write in. .NET provides the runtime that executes the compiled program
+// and the libraries it uses. Console.WriteLine is one of those library methods.
 Console.WriteLine("Welcome to C#!");
 Console.WriteLine();
 Console.WriteLine("C# Features:");

@@ -1,3 +1,7 @@
+// Practice combining these concepts in a small project. For example, a console task tracker can
+// use a class for each task, a list for storage, LINQ for filtering, and JSON-file operations to
+// persist the tasks between runs.
+
 Console.WriteLine("Congratulations on completing 100 C# Concepts!");
 Console.WriteLine("Build your next C# project!");
 Console.WriteLine();

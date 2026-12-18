@@ -1,3 +1,7 @@
+// Use // for a brief explanation and /* ... */ when a comment spans lines. On API members, ///
+// XML documentation describes contracts for IntelliSense and generated docs. This example uses it
+// to show the syntax.
+
 // Single-line comment
 int studentID = 1001;
 

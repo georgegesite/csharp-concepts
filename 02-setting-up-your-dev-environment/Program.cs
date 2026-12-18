@@ -8,6 +8,8 @@
 // 5. Download .NET SDK from dotnet.microsoft.com
 // 6. Run 'dotnet --version' in terminal to confirm installation
 
+// The editor helps you write code. The .NET SDK builds and runs it. This program prints setup
+// instructions. Run dotnet --version in a terminal to check that the SDK is available.
 Console.WriteLine("Your C# environment is set up!");
 Console.WriteLine();
 Console.WriteLine("Verify your installation:");

@@ -1,3 +1,7 @@
+// Overloads have the same name with different parameter lists. At compile time, C# chooses an
+// overload using the number and types of arguments. Changing only the return type cannot create a
+// new overload.
+
 Calculator calc = new Calculator();
 
 // Calls the int version

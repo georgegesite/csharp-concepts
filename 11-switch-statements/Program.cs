@@ -1,3 +1,6 @@
+// A switch expression maps an input to a result. C# checks the arms in order, and => gives the
+// value for the first matching pattern. The discard pattern _ handles every remaining input.
+
 int dayNumber = 1;
 string dayName = dayNumber switch
 {

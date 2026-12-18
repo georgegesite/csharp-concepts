@@ -1,3 +1,6 @@
+// An interface describes what a type can do. Typing the variable as IDrawable lets the caller use
+// Draw with any object that implements the interface. This example supplies a Circle.
+
 IDrawable circle = new Circle();
 circle.Draw();
 

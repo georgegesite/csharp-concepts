@@ -1,5 +1,6 @@
+// An override changes how a derived object responds to an inherited virtual method. Dog.MakeSound
+// runs for a Dog object, including when the reference is held in a variable of type Animal.
 Dog dog = new Dog();
-// Prints "Woof!" because the object is a Dog, even if the variable is typed as Animal.
 dog.MakeSound();
 
 class Animal
